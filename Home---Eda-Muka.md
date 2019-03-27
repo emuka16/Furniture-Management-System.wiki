@@ -5,6 +5,8 @@ Welcome to the Furniture-Inventory-System wiki!
 2. We divided among the members the part of requirement documents that we have to do. 
 3. I made some schemas to create an idea. 
 4. I made description of the project on GitHub.
+5. I am responsible for the non-functional requirements (system interface, security, data management, standards 
+   compliance).
 
 ### Week 3
 ***
