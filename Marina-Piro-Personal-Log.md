@@ -1,6 +1,21 @@
+Week 4
+1. We made some schemes to create a better idea how the system will work.
+2. I am responsible for a part of nonfunctional requirements, specifically the user interface, usability, performance and manageability and maintainability.
+3. I started working on the requirements.
+4. We will also start working with the diagrams and more schemes.
+
+***
+
+Week 3
+1. We got together to further discuss about the project details.
+2. We decided on all the parts our system will consist of: product, orders, suppliers, customers, bills, to name but a few.
+3. We divided the work of the requirements specification draft.
+
+***
+Week 1 & 2
 1. After joining the WhatsApp group created by our team leader, Eda Muka, we got together to discuss about the topic of our project.
 2. I created my GitHub account and accepted the invitation of the team leader to the project.
 3. I am in charge of part of the coding and also researching possible libraries.
 4. I also presented my ideas on the functionalities and the structure of the project.
 5. I agreed with the other team members to meet again the following week.
-***
+
