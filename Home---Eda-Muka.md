@@ -4,6 +4,8 @@ Welcome to the Furniture-Inventory-System wiki!
 1. This week we decided which will be users and their functionalities.
 2. We divided among the members the part of requirement documents that we have to do. 
 3. I made some schemas to create an idea. 
+4. I made description of the project on GitHub.
+
 ### Week 3
 ***
 1. We discussed for the project details and features. 
