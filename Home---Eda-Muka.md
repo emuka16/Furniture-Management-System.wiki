@@ -1,15 +1,24 @@
 Welcome to the Furniture-Inventory-System wiki!
-
-### 19/03/2019
+### Week 4
 ***
-This week we discussed about the project ideas. 
-We decided to make a Furniture Inventory System for a specific company in Albania. 
-We decided as the mean of communication WhatsApp and set time for our other meetings. 
-Discussed about the objectives, missions and what is our program going to be focused on.
-The team leader is chosen to be Eda Muka.
-The work is divided among the other members of the group. 
-Team leader created a repository on GitHub and added the others members. 
-Each member of the group create their own Personal Log. 
-We decided about sections which are going to be included in the project.
+1. This week we decided which will be users and their functionalities.
+2. We divided among the members the part of requirement documents that we have to do. 
+3. I made some schemas to create an idea. 
+### Week 3
+***
+1. We discussed for the project details and features. 
+2. We decided which modules have to be included on project (sales, bill, suppliers, reports, employees)
+3. We decided the distribution of tasks between members.
+### Week 1&2 
+***
+1. We discussed about the project ideas. 
+2. We decided to make a Furniture Management System for a specific company in Albania. 
+3. I created group on WhatsApp and invited other team members.
+4. Discussed about the objectives, missions and what is our program going to be focused on.
+5. The team leader is chosen to be Eda Muka.
+6. The work is divided among the other members of the group. 
+7. I created a repository on GitHub and added the others members. 
+8. Each member of the group create their own Personal Log. 
+9. We decided about sections which are going to be included in the project.
 
 
