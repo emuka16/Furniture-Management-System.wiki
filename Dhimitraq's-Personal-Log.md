@@ -1,3 +1,5 @@
+**Week 1**
+
 In the first week, we had our first meeting and discussed about our project idea:
 
 1. We got to know more about each other, exchanged our contact informations and created an whatsapp group, in which we are going to be up-to-date about everthing.
