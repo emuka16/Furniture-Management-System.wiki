@@ -1,4 +1,10 @@
 Welcome to the Furniture-Inventory-System wiki!
+### Week 5
+***
+1. This week we worked with the Requirements document.
+2. I am responsible for the system interface, security, data management, standards compliance part of non-functional requirements.
+3. Also I did all the sketches regarding to the interface of our system.
+
 ### Week 4
 ***
 1. This week we decided which will be users and their functionalities.
