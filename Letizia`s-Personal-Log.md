@@ -1,7 +1,14 @@
+_**Week 5**_
+1. Gave some ideas about some other features of each user.
+2. Analysed the portability and domain requirements of our program.
+3. Reviewed some user scenarios and gave a more detailed description for each of them.
+4. Submitted my work about the above mentioned non-functional requirements and user scenarios.
+
+***
 _**Week 4**_
 1. Focused my work on the non-functional requirements such as: portability, domain requirements and other non-functional requirements. 
 2. Worked on the probable user scenarios.
-3. Developed some possible use case diagrams.
+3. Developed some possible sketches.
 ***
 
 _**Week 3**_
