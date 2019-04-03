@@ -2,7 +2,7 @@
 
 - Put our work altogether in one document
 - Created the first final draft of requirements specification
-- Printed and gave a hardcopy of sketches and draft to the professor
+- Gave a hardcopy of sketches and draft to the professor
 - Recorded the last group meeting
 - Created the fifth meeting report
 - Discussed about three tasks assigned from the professor
