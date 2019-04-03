@@ -1,3 +1,13 @@
+
+***
+
+Week 5
+1. We completed the requirement specification document, in which I was responsible for the user interface, usability performance and manageability/maintainability requirements.
+2. I put all the parts the group members had worked for the requirement document together.
+3. I gave some ideas on the initial sketches.
+
+***
+
 Week 4
 1. We made some schemes to create a better idea how the system will work.
 2. I am responsible for a part of nonfunctional requirements, specifically the user interface, usability, performance and manageability and maintainability.
