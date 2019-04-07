@@ -19,6 +19,8 @@ WEEK 3
 4.My task was to make the functional requirement but it is not decided yet.
 5.Decided about next meeting.
 
+
+***
 ***
 
 WEEK 4
@@ -27,5 +29,9 @@ WEEK 4
 3.We have made some figures how the software will be built.
 4.We decided what information will be just documentation and for what we will make code.
 ***
+WEEK 5
+1.I have worked with requirement function so i submitted them.
+2.I gave some ideas about the continuity of software.
+3.I have met the economist of the company to take more information. 
 
 
