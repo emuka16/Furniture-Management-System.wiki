@@ -4,6 +4,12 @@ Welcome to the Furniture-Inventory-System wiki!
 1. This week we worked with the Requirements document.
 2. I am responsible for the system interface, security, data management, standards compliance part of non-functional requirements.
 3. Also I did all the sketches regarding to the interface of our system.
+4. Marina Piro was responsible about the part of non-functional especially (user interface, usability performance and manageability/maintainability requirements)
+5. Kejsi Kallmeti was responsible about functional requirements.
+6. Goldena Hoxhaj was responsible about the Product/Service Description.
+7. Pulia Letizia Naska was responsible about portability and domain requirements of our program and reviewed some 
+   user scenarios.
+8. Dhimitraq Stambolliu was responsible about the first part of document, executive summary.
 
 ### Week 4
 ***
