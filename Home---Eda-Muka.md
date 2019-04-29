@@ -6,7 +6,6 @@ Welcome to the Furniture-Inventory-System wiki!
 4. Review of user scenarios 
 4. Recorded the meeting 
 ***
-1. We discussed 
 ### Week 6
 ***
 Midterm Week
