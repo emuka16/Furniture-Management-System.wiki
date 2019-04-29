@@ -1,4 +1,7 @@
 Welcome to the Furniture-Inventory-System wiki!
+### Week 6
+***
+Midterm Week
 ### Week 5
 ***
 1. This week we worked with the Requirements document.
