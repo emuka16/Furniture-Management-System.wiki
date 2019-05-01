@@ -1,4 +1,13 @@
+Week 7
+1. We got together to discuss about the next draft our our project, which is design schemes.
+2. We reviewed and improved user scenarios. 
+3. We divided among each other who will work on which scheme.
+4. I am responsible for the state diagram and sequence diagram.
 
+***
+Week 6
+
+Midterm
 ***
 
 Week 5
