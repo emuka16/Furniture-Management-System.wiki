@@ -1,3 +1,13 @@
+_**Week 7**_
+1. During our meeting we discussed about the next step in our project: design schemas.
+2. I worked with the user scenarios table and descriptions.
+3. Gave ideas for different UML diagrams, DFDs and ERDs. 
+***
+
+_**Week 6**_
+1. Midterm
+***
+
 _**Week 5**_
 1. Gave some ideas about some other features of each user.
 2. Analysed the portability and domain requirements of our program.
@@ -24,4 +34,3 @@ _**Week 1&2**_
 3. I took the responsibility of being the tester, who is in charge on the processing and running of the program.
 4. Also, I will help with the coding part.
 
-***
