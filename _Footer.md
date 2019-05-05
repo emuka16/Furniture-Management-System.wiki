@@ -1,3 +1,6 @@
+Week 7
+***
+
 1.We made the next meeting.
 2.We discussed about our tasks.
 3.Divide the work.
