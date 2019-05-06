@@ -1,17 +1,22 @@
 
-WEEK 1&2
+### Week 6
 
+Midterm Week
 
-1. I created my personal log in GitHub
-2.I have contacted the company and I founded what problem did they face,so we could make a software for it.
-3.During the meeting I gave ideas about our objectives and how we will divide the work.
-4.I gave some ideas about the design of software.
+### Week 5
 
+1.I have worked with requirement function so i submitted them.
+2.I gave some ideas about the continuity of software.
+3.I have met the economist of the company to take more information.
 
-***
+### Week 4
 
+1.As I said we have added some new fields like human resources,sales,purchases etc.
+2.I have contacted again the company and I have take some information about the company.
+3.We have made some figures how the software will be built.
+4.We decided what information will be just documentation and for what we will make code.
 
-WEEK 3
+### Week 3
 
 1.We made our meeting and discussed again.
 2.We decided to add more fields in project in order to make it more comprehensive.
@@ -19,19 +24,14 @@ WEEK 3
 4.My task was to make the functional requirement but it is not decided yet.
 5.Decided about next meeting.
 
+### Week 1&2
 
-***
-***
+1. I created my personal log in GitHub
+2.I have contacted the company and I founded what problem did they face,so we could make a software for it.
+3.During the meeting I gave ideas about our objectives and how we will divide the work.
+4.I gave some ideas about the design of software.
 
-WEEK 4
-1.As I said we have added some new fields like human resources,sales,purchases etc.
-2.I have contacted again the company and I have take some information about the company.
-3.We have made some figures how the software will be built.
-4.We decided what information will be just documentation and for what we will make code.
-***
-WEEK 5
-1.I have worked with requirement function so i submitted them.
-2.I gave some ideas about the continuity of software.
-3.I have met the economist of the company to take more information. 
+
+
 
 
