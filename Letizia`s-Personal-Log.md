@@ -1,3 +1,9 @@
+_**Week 8**_
+1. On our last meeting we further developed the business requirements of the software.
+2. We checked diagrams among each other in order to maintain a common logic of the workflow. 
+3. I am responsible of the ERD and component diagram. 
+***
+
 _**Week 7**_
 1. During our meeting we discussed about the next step in our project: design schemas.
 2. I worked with the user scenarios table and descriptions.
