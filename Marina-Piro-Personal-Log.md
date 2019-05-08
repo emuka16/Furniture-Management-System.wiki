@@ -1,3 +1,11 @@
+Week 8 
+1. our group has gathered twice this week.
+2. We have discussed and shared ideas regarding the diagrams.
+3. I have finished working on the state diagrams.
+4. I am still working with the sequence diagrams.
+
+***
+
 Week 7
 1. We got together to discuss about the next draft our our project, which is design schemes.
 2. We reviewed and improved user scenarios. 
