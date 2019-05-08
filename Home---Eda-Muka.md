@@ -1,4 +1,13 @@
 Welcome to the Furniture-Inventory-System wiki!
+### Week 8
+1. We fixed and edited some part of Documentation such as User Scenarios.
+2. Each member of the group is working with their assigned diagrams.
+3. According to the documentation, I made Use Cases according to User scenarios. 
+4. I worked with Data Flow Diagram and with Deployment Diagram.
+5. I gave suggestions for some functions of the Finance Module. 
+6. We collaborate with each other for Use Case, Activity, State, Class Diagrams. 
+7. We are checking each other diagrams in order to be in the same logic.
+
 ### Week 7
 1. Made a structure plan for dividing task on the diagrams and schemas
 2. Made some review of user requirements 
