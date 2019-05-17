@@ -1,4 +1,10 @@
 Welcome to the Furniture-Inventory-System wiki!
+### Week 9
+1. Completed the second draft of the requirements. 
+2. I finished my work on Data Flow Diagrams, Deployment Diagram and tabular form of Use cases and I gave ideas for Collaboration diagram.
+3. Each of the member of group finished on time their tasks.
+4. We controlled each other diagrams if there was any mistake. 
+4. We scheduled a next meeting day.
 ### Week 8
 1. We fixed and edited some part of Documentation such as User Scenarios.
 2. Each member of the group is working with their assigned diagrams.
