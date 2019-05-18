@@ -1,3 +1,9 @@
+Week 9
+1. We completed second draft of requirements document.
+2. I finished my work on state diagrams and sequence diagrams.
+3. After feedback from the professor, I will still be improving the diagrams. 
+***
+
 Week 8 
 1. Our group has gathered twice this week.
 2. We have discussed and shared ideas regarding the diagrams.
