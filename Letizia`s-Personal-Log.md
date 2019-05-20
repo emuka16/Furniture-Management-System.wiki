@@ -1,3 +1,10 @@
+_**Week 9**_
+1. Further development of ER diagrams was added to the second draft of the document.
+2. I worked with the ERD with and without attributes.
+3. A temporary version of the component diagram was developed by me.
+4. I organized the diagrams in the second draft of the document.
+
+***
 _**Week 8**_
 1. On our last meeting we further developed the business requirements of the software.
 2. We checked diagrams among each other in order to maintain a common logic of the workflow. 
