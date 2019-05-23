@@ -1,3 +1,9 @@
+_**Week 10**_
+1. The component diagram will be further developed.
+2. I will contribute in the coding part of the web application.
+3. I gave some ideas about the software and started working on them. 
+***
+
 _**Week 9**_
 1. Further development of ER diagrams was added to the second draft of the document.
 2. I worked with the ERD with and without attributes.
