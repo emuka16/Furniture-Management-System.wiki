@@ -1,3 +1,10 @@
+Week 10 
+1. After some feedback from the professor, we are working on mistakes made on both drafts of the requirement document. 
+2. I am improving the sequence diagrams.
+3. We got together to divide work on the code. 
+4. We started working on the code. 
+
+***
 Week 9
 1. We completed second draft of requirements document.
 2. I finished my work on state diagrams and sequence diagrams.
