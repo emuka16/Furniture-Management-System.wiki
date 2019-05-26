@@ -1,0 +1,54 @@
+ WEEK 9
+# We completed second draft of requirements document.
+# I finished Activity Diagram and User Cases diagram.
+# After we discussed with professor i will make some changes in diagrams.
+
+ WEEK 8
+# We are gathered two times this week.
+# We have discussed about diagrams in order to be all in a logical way.
+# I met the manager of company and I took the necessary information about project.
+# I am still working on activity and use cases diagrams.
+
+
+WEEK 7
+# We made the next meeting.
+# We discussed about tasks.
+# Divide the work.
+# I will work for user cases and activity diagram.
+# We decided for next meeting.
+
+WEEK 6
+Midterm Week
+
+
+WEEK 5
+# I have worked with requirement function so i submitted them.
+# I gave some ideas about the continuity of software.
+# I have met the economist of the company to take more information.
+
+
+ WEEK 4
+# As I said we have added some new fields like human resources,sales,purchases etc.
+# I have contacted again the company and I have take some information about the company.
+# We have made some figures how the software will be built.
+# We decided what information will be just documentation and for what we will make code.
+
+
+ WEEK 3
+# We made our meeting and discussed again.
+# We decided to add more fields in project in order to make it more comprehensive.
+# As we added more,we divided the work again.
+# My task was to make the functional requirement but it is not decided yet.
+# Decided about next meeting.
+
+
+WEEK 1&2
+# I created my personal log in GitHub
+# I have contacted the company and I founded what problem did they face,so we could make a software for it.
+# During the meeting I gave ideas about our objectives and how we will divide the work.
+# I gave some ideas about the design of software.
+
+
+
+
+
