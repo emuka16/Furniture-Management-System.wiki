@@ -1,3 +1,9 @@
+_**Week 11**_
+1. I updated the component diagram
+2. I am working with the code of the web application.
+
+***
+
 _**Week 10**_
 1. The component diagram will be further developed.
 2. I will contribute in the coding part of the web application.
