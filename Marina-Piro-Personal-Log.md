@@ -1,3 +1,9 @@
+Week 11
+1. I am working on the mistakes made on the sequence diagram. 
+2. I am working on the code for the software.
+3. We started working on the last chapters of the document. 
+
+***
 Week 10 
 1. After some feedback from the professor, we are working on mistakes made on both drafts of the requirement document. 
 2. I am improving the sequence diagrams.
