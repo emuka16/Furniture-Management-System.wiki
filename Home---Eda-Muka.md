@@ -1,4 +1,9 @@
 Welcome to the Furniture-Inventory-System wiki!
+### Week 10
+1. This week we worked with the code implementation.
+2. We edit the document by adding the required parts. 
+
+
 ### Week 9
 1. Completed the second draft of the requirements. 
 2. I finished my work on Data Flow Diagrams, Deployment Diagram and tabular form of Use cases and I gave ideas for Collaboration diagram.
