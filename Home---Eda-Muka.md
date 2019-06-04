@@ -2,6 +2,8 @@ Welcome to the Furniture-Inventory-System wiki!
 ### Week 10
 1. This week we worked with the code implementation.
 2. We edit the document by adding the required parts. 
+3. I have worked with the part of Project Management, preparing network analysis, Gantt Chart and with the section of Future work in the documentation.
+4. Other members of the group have changed necessary parts of the documentation and preparing for presentation.
 
 
 ### Week 9
